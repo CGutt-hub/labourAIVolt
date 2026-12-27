@@ -357,18 +357,18 @@ occupational risk scoring.
 
 ![labourAIVolt icon](icon.svg)
 
-Matte-black Gothic design system (shared across Cagatay's tools, 2026-12-27):
-pointed-arch motif, serif display type (Georgia fallback), small radii (2–6 px).
+Professional yellow-grey design (shared across Cagatay's tools):
+matte grey surfaces, yellow accent, sans-serif UI type, rounded corners.
 
 | Token | Value | Role |
 |---|---|---|
-| `--bg` | `#0a0a0c` | page background |
-| `--surface` | `#16161a` | cards / panels |
-| `--border` | `#2b2b31` | hairlines |
-| `--text` | `#e9e3d3` | primary text (warm parchment) |
-| `--muted` | `#a39c8c` | secondary text |
-| `--gold` | `#c9a227` | primary accent |
-| `--copper` | `#b87333` | secondary accent / hover |
-| `--silver` | `#c7c9d1` | tertiary accent |
+| `--bg` | `#0f0f0f` | page / app background |
+| `--surface` | `#161616` | panels, cards |
+| `--surface-2` | `#1c1c1c` | raised surfaces |
+| `--border` | `#2a2a2a` | hairlines |
+| `--text` | `#e8e8e8` | primary text |
+| `--muted` | `#a0a0a0` | secondary text |
+| `--accent` | `#c9a227` | yellow accent |
 
-No web UI in this repo; the tokens apply to future reports/dashboards and the icon above.
+Exceptions: vagalBrake keeps its gothic design; surveyWorkbench colours
+are unchanged.
