@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Gothic pointed-arch icon">
+  <rect width="128" height="128" rx="6" fill="#0a0a0c"/>
+  <path d="M24 112 V58 C24 34 44 22 64 10 C84 22 104 34 104 58 V112" fill="#16161a" stroke="#c9a227" stroke-width="3"/>
+  <path d="M34 112 V60 C34 42 48 32 64 22 C80 32 94 42 94 60 V112" fill="none" stroke="#2b2b31" stroke-width="2"/>
+  <path d="M70 34 L50 70 H63 L58 98 L82 60 H68 Z" fill="#c9a227" stroke="#b87333" stroke-width="2" stroke-linejoin="round"/>
+</svg>
